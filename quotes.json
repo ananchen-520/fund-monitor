@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T04:51:17+08:00",
-  "checkedAt": "2027-01-02T04:51:17+08:00",
+  "updatedAt": "2027-01-03T02:56:33+08:00",
+  "checkedAt": "2027-01-03T02:56:33+08:00",
   "prices": {
     "00757": 135.6,
     "DSE11": 511.22,
@@ -19,7 +19,7 @@
     "JFE15": "https://tw.finance.yahoo.com/fund/F0GBR05VVS%3AFO/history",
     "DSE4": "https://mmafund.sinopac.com/w/wr/wr02.djhtm?a=ACDD01-TT1"
   },
-  "status": "00757 成功：2026-12-31，135.6；DSE11 成功：2026-12-31，511.22；DSE4 失敗，保留原值：<urlopen error [Errno 111] Connection refused>；JFE15 成功：2026-12-31，134.7；USD/TWD 成功：2027-01-01，33.169023",
+  "status": "00757 成功：2026-12-31，135.6；DSE11 成功：2026-12-31，511.22；DSE4 失敗，保留原值：<urlopen error [Errno 111] Connection refused>；JFE15 成功：2026-12-31，134.7；USD/TWD 成功：2027-01-02，33.182384",
   "funds": {
     "DSE11": {
       "name": "安聯台灣科技基金",
@@ -45,7 +45,7 @@
       "quoteStatus": "TWSE_automatic"
     }
   },
-  "fxDate": "2027-01-01",
+  "fxDate": "2027-01-02",
   "fxSource": "ExchangeRate-API open access (reference rate)",
-  "fx": 33.169023
+  "fx": 33.182384
 }
